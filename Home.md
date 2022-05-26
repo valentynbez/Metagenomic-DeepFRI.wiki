@@ -1,9 +1,9 @@
 # Welcome to the Metagenomic-DeepFRI wiki!  
 ##### Table of Contents  
-1. [Introduction](#introduction)  
+1. [Introduction](#1.introduction)  
     1.1. [Background](#background) 
 
-<a name="introduction"/>
+<a name="1.introduction"/>
 
 ## Introduction
 <a name="background"/>
